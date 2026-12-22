@@ -103,3 +103,6 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Local agent instructions
+AGENTS.md
